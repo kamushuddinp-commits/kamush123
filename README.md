@@ -45,3 +45,10 @@ A 3D environmental rescue game project built using web technologies and Three.js
 ---
 
 *Always Learning | Always Building | Always Improving*
+## 🎓 Education
+
+**College:** KG Reddy College of Engineering and Technology
+
+**Degree:** Bachelor of Technology (B.Tech)
+
+**Specialization:** Artificial Intelligence and Machine Learning (AIML)
